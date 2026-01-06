@@ -1,0 +1,5 @@
+{
+  "name": "D&O RationaleWriter",
+  "description": "An intelligent documentation assistant for D&O underwriters to convert complex risk notes into formal, audit-ready Rationale documents.",
+  "requestFramePermissions": []
+}
